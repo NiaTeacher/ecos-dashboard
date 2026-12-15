@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:10:56+09:00",
+  "updated_at": "2026-12-15T15:10:56+09:00",
   "timezone": "Asia/Seoul",
   "source": "한국은행 ECOS",
   "indicators": [
@@ -10,25 +10,13 @@
       "previous_value": 3.25,
       "change": 0.0,
       "change_rate": 0.0,
-      "date": "20261209",
+      "date": "20261212",
       "unit": "%",
       "stat_code": "722Y001",
       "item_code": "0101000",
       "status": "success",
       "error": "",
       "history": [
-        {
-          "date": "20251212",
-          "value": 2.5
-        },
-        {
-          "date": "20251213",
-          "value": 2.5
-        },
-        {
-          "date": "20251214",
-          "value": 2.5
-        },
         {
           "date": "20251215",
           "value": 2.5
@@ -1468,27 +1456,35 @@
         {
           "date": "20261209",
           "value": 3.25
+        },
+        {
+          "date": "20261210",
+          "value": 3.25
+        },
+        {
+          "date": "20261211",
+          "value": 3.25
+        },
+        {
+          "date": "20261212",
+          "value": 3.25
         }
       ]
     },
     {
       "category": "환율",
       "name": "원/달러 환율",
-      "current_value": 1319.6,
-      "previous_value": 1320.0,
-      "change": -0.40000000000009095,
-      "change_rate": -0.00030303030303037193,
-      "date": "20261211",
+      "current_value": 1321.5,
+      "previous_value": 1331.5,
+      "change": -10.0,
+      "change_rate": -0.007510326699211416,
+      "date": "20261215",
       "unit": "원",
       "stat_code": "731Y001",
       "item_code": "0000001",
       "status": "success",
       "error": "",
       "history": [
-        {
-          "date": "20251212",
-          "value": 1469.5
-        },
         {
           "date": "20251215",
           "value": 1472.5
@@ -2464,27 +2460,31 @@
         {
           "date": "20261211",
           "value": 1319.6
+        },
+        {
+          "date": "20261214",
+          "value": 1331.5
+        },
+        {
+          "date": "20261215",
+          "value": 1321.5
         }
       ]
     },
     {
       "category": "채권",
       "name": "국고채 3년",
-      "current_value": 3.555,
-      "previous_value": 3.628,
-      "change": -0.07299999999999995,
-      "change_rate": -0.02012127894156559,
-      "date": "20261211",
+      "current_value": 3.558,
+      "previous_value": 3.555,
+      "change": 0.0029999999999996696,
+      "change_rate": 0.0008438818565399914,
+      "date": "20261214",
       "unit": "%",
       "stat_code": "817Y002",
       "item_code": "010200000",
       "status": "success",
       "error": "",
       "history": [
-        {
-          "date": "20251212",
-          "value": 3.093
-        },
         {
           "date": "20251215",
           "value": 3.0
@@ -3460,27 +3460,27 @@
         {
           "date": "20261211",
           "value": 3.555
+        },
+        {
+          "date": "20261214",
+          "value": 3.558
         }
       ]
     },
     {
       "category": "채권",
       "name": "국고채 10년",
-      "current_value": 3.642,
-      "previous_value": 3.73,
-      "change": -0.08800000000000008,
-      "change_rate": -0.023592493297587152,
-      "date": "20261211",
+      "current_value": 3.623,
+      "previous_value": 3.642,
+      "change": -0.018999999999999684,
+      "change_rate": -0.005216913783635278,
+      "date": "20261214",
       "unit": "%",
       "stat_code": "817Y002",
       "item_code": "010210000",
       "status": "success",
       "error": "",
       "history": [
-        {
-          "date": "20251212",
-          "value": 3.409
-        },
         {
           "date": "20251215",
           "value": 3.325
@@ -4456,6 +4456,10 @@
         {
           "date": "20261211",
           "value": 3.642
+        },
+        {
+          "date": "20261214",
+          "value": 3.623
         }
       ]
     }
