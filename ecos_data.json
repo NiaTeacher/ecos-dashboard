@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:09:19+09:00",
+  "updated_at": "2026-12-26T01:15:47+09:00",
   "timezone": "Asia/Seoul",
   "source": "한국은행 ECOS",
   "indicators": [
@@ -10,17 +10,13 @@
       "previous_value": 3.25,
       "change": 0.0,
       "change_rate": 0.0,
-      "date": "20261222",
+      "date": "20261223",
       "unit": "%",
       "stat_code": "722Y001",
       "item_code": "0101000",
       "status": "success",
       "error": "",
       "history": [
-        {
-          "date": "20251225",
-          "value": 2.5
-        },
         {
           "date": "20251226",
           "value": 2.5
@@ -1467,6 +1463,10 @@
         },
         {
           "date": "20261222",
+          "value": 3.25
+        },
+        {
+          "date": "20261223",
           "value": 3.25
         }
       ]
